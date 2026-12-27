@@ -10,8 +10,9 @@ project:
   toc:
     - file: content/apropos.md
     - file: content/portfolio.md
+    - file: content/projet.ipynb
     - file: content/rapport_final.md
-    - file: content/mon_projet.ipynb
+    - file: content/img/ma_photo.png
     
 site:
   template: book-theme
